@@ -5,7 +5,7 @@
 # Codex Usage Bar
 
 [![Build and test](https://github.com/SvenKunkka/codex-usage-bar/actions/workflows/build.yml/badge.svg)](https://github.com/SvenKunkka/codex-usage-bar/actions/workflows/build.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MITNC%201.0-yellow.svg)](LICENSE)
 
 A lightweight, native macOS menu bar app that displays your remaining Codex usage.
 
@@ -65,7 +65,7 @@ All communication is between this app and the Codex process running locally on y
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE](LICENSE)
 
 ## Disclaimer
 
